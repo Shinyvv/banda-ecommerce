@@ -18,7 +18,7 @@ export function HeroSection() {
           className="space-y-6"
         >
           <p className="inline-flex items-center rounded-full bg-black px-3 py-1 text-xs font-semibold uppercase tracking-wide text-white">
-            Kodak vibes en Talagante
+            Fotografia a tu medida
           </p>
           <h1 className="text-4xl font-semibold uppercase tracking-wide text-foreground md:text-5xl">
             Todo para tus fotos en Talagante

@@ -1,7 +1,6 @@
 import { Card, CardContent, CardFooter } from "@/components/ui/card";
 import type { Service } from "@/lib/types/service";
 import { Badge } from "@/components/ui/badge";
-import { formatPriceCLP } from "@/lib/formatters";
 import { WhatsappButton } from "@/components/whatsapp/whatsapp-button";
 import { getWhatsappServiceUrl } from "@/lib/whatsapp";
 
@@ -21,15 +20,7 @@ export function ServiceCard({ service }: ServiceCardProps) {
         </div>
         <p className="text-sm text-muted-foreground">{service.description}</p>
         <div className="flex flex-wrap items-center gap-3 text-sm">
-          {service.priceFrom ? (
-            <span className="font-semibold text-foreground">
-              Desde {formatPriceCLP(service.priceFrom)}
-            </span>
-          ) : (
-            <span className="font-semibold text-foreground">
-              Consultar precio
-            </span>
-          )}
+          <span className="font-semibold text-foreground">$1000</span>
           {service.estimatedTime ? (
             <span className="text-muted-foreground">
               Tiempo: {service.estimatedTime}

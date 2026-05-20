@@ -47,3 +47,29 @@
 		@apply font-display tracking-wide;
 	}
 }
+
+@layer utilities {
+	@keyframes whatsapp-shake {
+		0%,
+		88%,
+		100% {
+			transform: translate3d(0, 0, 0);
+		}
+		90% {
+			transform: translate3d(-3px, 0, 0);
+		}
+		92% {
+			transform: translate3d(3px, 0, 0);
+		}
+		94% {
+			transform: translate3d(-2px, 0, 0);
+		}
+		96% {
+			transform: translate3d(2px, 0, 0);
+		}
+	}
+
+	.whatsapp-shake {
+		animation: whatsapp-shake 5s ease-in-out infinite;
+	}
+}

@@ -7,7 +7,6 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import { formatPriceCLP } from "@/lib/formatters";
 
 interface AdminServicesTableProps {
   services: Service[];
@@ -32,9 +31,7 @@ export function AdminServicesTable({ services }: AdminServicesTableProps) {
             <TableRow key={service.id}>
               <TableCell className="font-semibold">{service.name}</TableCell>
               <TableCell>{service.categoryId}</TableCell>
-              <TableCell>
-                {service.priceFrom ? formatPriceCLP(service.priceFrom) : "Consultar"}
-              </TableCell>
+              <TableCell>$1000</TableCell>
               <TableCell>{service.estimatedTime ?? "-"}</TableCell>
               <TableCell>{service.visible ? "Si" : "No"}</TableCell>
               <TableCell>{service.featured ? "Si" : "No"}</TableCell>

@@ -48,9 +48,6 @@ export function SiteFooter() {
           </div>
         </div>
         <Separator className="my-6" />
-        <p className="text-xs text-muted-foreground">
-          Catalogo digital demo. Conversion principal por WhatsApp.
-        </p>
       </div>
     </footer>
   );
