@@ -1,34 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Banda Fotografica Talagante
 
-## Getting Started
+Demo de catalogo digital con conversion por WhatsApp. No es un e-commerce tradicional.
 
-First, run the development server:
+## Stack
+
+- Next.js App Router 16.2.6
+- TypeScript 6
+- Tailwind CSS 4.3
+- shadcn/ui
+- Motion for React
+- Prisma 7.8 (solo preparado, no activo)
+
+## Comandos
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
 pnpm dev
-# or
-bun dev
+pnpm build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Enfoque de la demo
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Catalogo y landing con datos mock tipados.
+- Conversion exclusiva por WhatsApp.
+- Sin carrito, sin checkout, sin pagos ni CRM.
+- Admin demo visual sin autenticacion real.
 
-## Learn More
+## Estructura base
 
-To learn more about Next.js, take a look at the following resources:
+- app/: paginas publicas + admin demo
+- components/: UI, layout, secciones y widgets
+- lib/: tipos, mocks, data layer, helpers
+- prisma/: schema preparado para fase futura
+- docs/: plan de migracion a VPS
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Migracion futura a VPS
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Ver [docs/backend-migration-plan.md](docs/backend-migration-plan.md) para el plan resumido.
 
-## Deploy on Vercel
+## Notas
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Las imagenes son placeholders. Reemplazar por material real antes de produccion.
+- Las variables de entorno en .env.example no son obligatorias en esta fase.
